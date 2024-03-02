@@ -1,6 +1,6 @@
 Este caso de uso ocorre quando o usuário deseja realizar calcular combustível.
 
-Para maiores informações sobre o requisito, consulte o ...
+Para maiores informações sobre o requisito, consulte o [RF01](https://github.com/pedro137/teste/wiki/RF01).
 
 ## Autores
 
