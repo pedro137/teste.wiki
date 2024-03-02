@@ -1,6 +1,6 @@
 Este caso de uso ocorre quando o usuário deseja sair do sistema.
 
-Para maiores informações sobre o requisito, consulte o ...
+Para maiores informações sobre o requisito, consulte o [RF03](https://github.com/pedro137/teste/wiki/RF03).
 
 ## Autores
 
